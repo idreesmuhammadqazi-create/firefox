@@ -3,8 +3,8 @@ browser.runtime.onInstalled.addListener(() => {
   console.log('PseudoRun extension installed');
 });
 
-// Browser action click handler
-browser.browserAction.onClicked.addListener((tab) => {
+// Action click handler (Manifest V3)
+browser.action.onClicked.addListener((tab) => {
   browser.tabs.create({
     url: browser.runtime.getURL('index.html')
   });
