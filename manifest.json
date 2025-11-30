@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "PseudoRun - IGCSE Pseudocode Editor",
   "version": "1.0.0",
-  "description": "Complete IGCSE/A-LEVELS pseudocode editor and simulator that works 100% offline. Write, debug, and execute Cambridge pseudocode with real-time validation. Features 22 built-in examples, interactive tutorial, syntax reference, practice problems, and exam mode. Perfect for Computer Science students learning programming concepts without internet dependency.",
+  "description": "Offline IGCSE pseudocode editor with 22 examples, tutorial, syntax validation, and exam mode for Computer Science students.",
 
   "permissions": [
     "storage",
